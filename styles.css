@@ -1,0 +1,249 @@
+body {
+  margin: 0;
+  font-family: 'Open Sans';
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  height: 51.5px;
+}
+
+.header__lft-btn,
+.header__rt-btn {
+  display: flex;
+  align-items: center;
+}
+
+.header__btn {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  margin: 5px;
+  font-size: 13px;
+  text-decoration: none;
+  color: black;
+}
+
+.header__btn:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.material-symbols-outlined {
+  border-radius: 100px;
+  height: 48px;
+  width: 48px;
+  display: flex!important;
+  align-items: center;
+  justify-content: center;
+}
+
+.material-symbols-outlined:hover {
+  background-color: lightgray;
+}
+
+.header__btn--sign-in {
+  display: flex;
+  justify-content: center;
+  border-radius: 100px;
+  background-color: #0b57d0;
+  color: white;
+  height: 30px;
+  width: 72px;
+}
+
+.header__btn--sign-in:hover {
+  text-decoration: none;
+  box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.211);
+}
+
+.logo-sec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 92px;
+  height: 290px;
+}
+
+.logo-sec__logo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 5rem;
+  font-weight: 600;
+  position: relative;
+  margin: 0 0 0 45px;
+}
+
+.logo-sec__letter {
+  font-family: 'Noto Sans';
+  margin: 0;
+  letter-spacing: -0.3rem;
+}
+
+.logo-sec__google-g {
+  height: 90px;
+  position: absolute;
+  left: -78px;
+}
+
+.logo-sec__letter--tilt { transform: rotate(-15deg); }
+
+.logo-sec__letter--blue { color: rgb(66, 133, 244); }
+
+.logo-sec__letter--red { color: rgb(234, 67, 53); }
+
+.logo-sec__letter--yellow { color: rgb(251, 188, 5); }
+
+.logo-sec__letter--green { color: rgb(52, 168, 83); }
+
+.search-sec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.search-sec__searchbar {
+  display: flex;
+  align-items: center;
+  border: 1px solid #dadce0;
+  box-shadow: 0px 3px 10px 0px rgba(31, 31, 31, 0.08);
+  border-radius: 26px;
+  margin: 0 auto;
+  width: 688px;
+  height: 50px;
+  justify-content: space-evenly;
+}
+
+.search-sec__searchbar:hover {
+  box-shadow: 0px 1px 10px 0px rgba(31, 31, 31, 0.225);
+}
+
+.search-sec__input {
+  border: none;
+  width: 70%;
+  height: 40px;
+  padding: 5px;
+  font-size: 1rem;
+}
+
+.search-sec__input:focus {
+  outline: none;
+  border: none;
+}
+
+.search-sec__icon {
+  margin-left: 8px;
+}
+
+.search-sec__icon-btn {
+  cursor: pointer;
+  margin: 0 7px;
+}
+
+.search-sec__ai-btn {
+  display: flex;
+  align-items: center;
+  background-color: #f8f9fa;
+  border-radius: 40px;
+  height: 32px;
+  width: 93px;
+  font-weight: 500;
+  line-height: 20px;
+  font-size: 14px;
+  border: 2px solid transparent;
+}
+
+.search-sec__ai-btn:hover {
+  background: 
+    linear-gradient(#f8f9fa, #f8f9fa) padding-box,
+    conic-gradient(
+      #3186ff00 0deg, 
+      #34a853 43deg, 
+      #ffd314 65deg, 
+      #ff4641 105deg, 
+      #3186ff 144deg, 
+      #3186ff 180deg, 
+      #3186ff00 324deg, 
+      #3186ff00 360deg) border-box;
+  border: 2px solid transparent;
+}
+
+.search-sec__btn-cont {
+  padding-top: 18px;
+  height: 70px;
+}
+
+.search-sec__search-btn {
+  background-color: #f8f9fa;
+  border: 1px solid #f8f9fa;
+  border-radius: 8px;
+  color: #3c4043;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 11px 4px;
+  padding: 0 16px;
+  height: 36px;
+  min-width: 54px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.search-sec__search-btn:hover {
+  border: 1px solid lightgray;
+}
+
+.footer {
+  display: flex;
+  width: 100%;
+  height: 47.5px;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #F2F2F2;
+  position: fixed;
+  bottom: 0;
+}
+
+.footer__btn {
+  color: black;
+  text-decoration: none;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.footer__btn:hover {
+  text-decoration: underline;
+}
+
+.footer__mid-sec {
+  display: flex;
+  align-items: center;
+}
+
+.footer__btn--mid-txt {
+  padding: 0;
+}
+
+@media screen and (max-width: 900px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 10px 0;
+  }
+  .footer__lft-btn,
+  .footer__rt-btn {
+    order: 2;
+    margin-bottom: 4px;
+  }
+  .footer__mid-sec {
+    order: 1;
+    width: 100%;
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+}
